@@ -13,7 +13,6 @@ Componenta **Dispatcher** din ciclul de procesare automatizată a rapoartelor an
 
 ## 📁 Structura proiectului
 
-```text
 Generate_Yearly_Report_Dispatcher_Windows/
 ├── Data/
 │   └── Config.xlsx                     # Setări de mediu, Assets și Queue Name
@@ -27,3 +26,20 @@ Generate_Yearly_Report_Dispatcher_Windows/
 ├── Main.xaml                           # Orchestratorul principal
 ├── PopulateQueue.xaml                  # Adăugarea datelor filtrate în Orchestrator
 └── project.json                        # Dependențe și configurație
+
+## ⚙️ Configurare & Setări (`Data/Config.xlsx`)
+
+* **`OrchestratorQueueName`**: `YearlyReport_Performer_Queue`
+* **`ACME_Url`**: `https://acme-test.uipath.com/`
+* **`ACME_Credential`**: `ACME_User_Credentials`
+
+## 🛠️ Cum se folosește?
+
+1. Asigură-te că ai creat Queue-ul `YearlyReport_Performer_Queue` în UiPath Orchestrator.
+2. Clonează repository-ul:
+   git clone https://github.com/NicoriciIoan/Generate_Yearly_Report_Dispatcher_Windows.git
+3. Deschide `Main.xaml` în UiPath Studio și dă-i **Run**.
+
+---
+**Developer:** Nicorici Ioan  
+**Profil:** Electronică Aplicată, Facultatea de Electronică, Telecomunicații și Tehnologia Informației (ETTI) - POLITEHNICA București
